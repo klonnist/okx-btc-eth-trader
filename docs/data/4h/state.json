@@ -15,9 +15,9 @@
       "margin": 500.0,
       "leverage": 5.0,
       "opened_at": "2026-12-11T01:52:26.335152+00:00",
-      "last_price": 1452.08,
-      "unrealized_pnl": 0.0,
-      "unrealized_r": 0.0
+      "last_price": 1439.44,
+      "unrealized_pnl": 21.76,
+      "unrealized_r": 0.2
     }
   },
   "closed_trades": [
@@ -193,7 +193,7 @@
     "losses": 10,
     "win_rate_pct": 33.33,
     "total_pnl": -48.8,
-    "unrealized_pnl": 0.0
+    "unrealized_pnl": 21.76
   },
-  "last_updated": "2026-12-11T01:52:26.335185+00:00"
+  "last_updated": "2026-12-11T17:37:25.352074+00:00"
 }
