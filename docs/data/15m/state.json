@@ -3,8 +3,23 @@
   "leverage": 10.0,
   "margin_per_trade": 500.0,
   "starting_balance": 10000.0,
-  "balance": 10101.025289212963,
-  "open_positions": {},
+  "balance": 10098.525289212963,
+  "open_positions": {
+    "ETH-USDT-SWAP": {
+      "symbol": "ETH-USDT-SWAP",
+      "side": "SELL",
+      "entry_price": 1516.11,
+      "sl": 1533.697256928608,
+      "tp": 1486.7979051189861,
+      "qty": 3.297913739768223,
+      "margin": 500.0,
+      "leverage": 10.0,
+      "opened_at": "2026-12-23T03:30:47.318212+00:00",
+      "last_price": 1516.11,
+      "unrealized_pnl": 0.0,
+      "unrealized_r": 0.0
+    }
+  },
   "closed_trades": [
     {
       "symbol": "ETH-USDT-SWAP",
@@ -463,8 +478,8 @@
     "wins": 18,
     "losses": 23,
     "win_rate_pct": 43.9,
-    "total_pnl": 101.03,
-    "unrealized_pnl": 0
+    "total_pnl": 98.53,
+    "unrealized_pnl": 0.0
   },
-  "last_updated": "2026-12-22T23:26:22.865115+00:00"
+  "last_updated": "2026-12-23T03:30:47.318244+00:00"
 }
